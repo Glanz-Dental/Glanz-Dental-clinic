@@ -1,26 +1,42 @@
-GLANZ DENTAL CLINIC — FINAL WEBSITE
+GLANZ Dental Clinic — Complete GitHub Pages website
+==================================================
 
-UPLOAD TO GITHUB PAGES
-1. Open this folder after extracting the ZIP.
-2. Upload index.html and the complete assets folder directly to the repository root.
-3. Do not upload the outer GLANZ_COMPLETE_WEBSITE folder as an extra nested folder.
-4. GitHub Pages should use the main branch and /root.
-5. Wait for the new deployment then hard refresh the live website.
+طريقة الرفع على GitHub Pages
+1) فك ضغط الملف ZIP في فولدر GLANZ_COMPLETE_WEBSITE.
+2) ارفع index.html وREADME.txt وفولدر assets مباشرة إلى جذر الـRepository.
+   لا ترفع فولدر GLANZ_COMPLETE_WEBSITE نفسه كفولدر إضافي داخل الـRepository.
+3) من Settings > Pages اختار Deploy from a branch، ثم main و /(root)، وبعدها Save.
+4) افتح رابط GitHub Pages بعد انتهاء النشر.
 
-BOOKING FORM
-The form is functional on static GitHub Pages. It prepares the visitor's details and opens WhatsApp to +20 155 377 4852. The selected date and time are preferences and must be confirmed by the clinic.
+الصفحة لا تحتاج npm أو Build أو Backend. كل الخطوط والصور والأكواد محلية.
 
-CONTENT STILL NEEDED IF AVAILABLE LATER
-- Real interior clinic photos such as rooms and equipment. None were supplied in the final material so no fake clinic photos were added.
-- Verified numerical doctor ratings and patient counts. No fabricated numbers or reviews were published as factual claims.
+هيكل الملفات
+index.html
+README.txt
+assets/css/style.css
+assets/js/script.js
+assets/images/ (WebP)
+assets/fonts/ (خط عربي محلي وترخيصه)
 
-TRACKING
-Add Google Analytics or Meta Pixel scripts inside the <head> of index.html before </head> when IDs are available.
+ملاحظات التشغيل
+- العربية هي اللغة الافتراضية؛ اختيار اللغة يحفظ على نفس الجهاز.
+- أزرار الحجز داخل أقسام الدكاترة تختار اسم الدكتور تلقائيًا في الفورم.
+- الفورم يتحقق من البيانات، ويمنع اختيار الجمعة والأيام الماضية أو الوقت خارج 2 ظهرًا–10 مساءً.
+- عند الضغط على "ابعت طلب الحجز" تفتح رسالة WhatsApp جاهزة على رقم العيادة. المستخدم يرسلها بنفسه؛ الموعد غير مؤكد قبل رد العيادة.
+- لا يتم تخزين بيانات الحجز في الموقع ولا يتم إرسالها قبل ضغط المستخدم زر الحجز.
+- التقييمات والنصوص والـ5 نجوم معتمدة من المستخدم في هذه المحادثة. لا توجد إحصائيات مرضى أو تقييمات غير معتمدة.
+- الحالات الخمس من النسخة السابقة GLANZ_DENTAL_CLINIC_FINAL_WEBSITE_DEC20.zip، معروضة في قسم النتائج فقط كما تم الاتفاق، دون نسبتها لطبيب معين. لم يتم التلاعب بنتيجة الأسنان؛ تم فقط تغيير المقاس والضغط. صورة العيادة المتاحة من نفس النسخة أعيد استخدامها بقص بصري مختلف في قسم التعريف بالعيادة.
+- قبل نشر الموقع العام، تأكد من موافقات نشر صور الحالات، ومن فتح روابط السوشيال واتساب والاتجاهات على حسابك الفعلي.
 
-MAIN CONTENT
-Text and links are in index.html. Visual styling is in assets/css/styles.css. Language and booking interactions are in assets/js/script.js.
+مراجعة الجودة (21 ديسمبر 2026)
+تم: مراجعة HTML، جميع الموارد المحلية والروابط الداخلية، النصوص ثنائية اللغة، ALT، حقول الفورم، عدد التخصصات والدكاترة والحالات والتقييمات والأسئلة، وفحص Syntax لملف JS.
+تم: اختبار منطق JavaScript باستخدام بيئة اختبار محاكاة للـDOM: اللغة وحفظها، إظهار التقييمات، سؤال FAQ واحد، اختيار الطبيب، التحقق من رقم الهاتف والجمعة والساعات، وترميز رسالة WhatsApp دون إرسال رسالة فعلية.
+تم: ضغط الصور إلى WebP، أكبر صورة حوالي 204 KiB، وتحميل مؤجل للصور أسفل أول شاشة.
+تم إعداد CSS responsive للموبايل والتابلت والكمبيوتر، مع breakpoints ومراعاة RTL وLTR. لم يتسن إجراء اختبار مرئي فعلي على 360/390/430/768/1366/1440 أو Chrome/Safari بسبب تعذر تشغيل المتصفحات في بيئة العمل ورفض اتصال المعاينة المحلية. لم يتم اختبار فتح الروابط الخارجية فعليًا. يلزم إكمال الاختبارات المرئية وتأكيد الروابط بعد رفع الملف على GitHub Pages.
+مراجع إجابات FAQ (للمراجعة التحريرية فقط):
+https://www.nhs.uk/Live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/
+https://www.nhs.uk/conditions/tooth-decay/
+https://www.nhs.uk/conditions/gum-disease/
+https://www.efp.org/for-patients/dental-implants/peri-implant-diseases
 
-V6 mobile refinement: smaller typography, tighter hierarchy, more whitespace, compact doctors/results, removed rating label badge.
-
-
-V12 update: five compact specialty squares in one row on mobile. Each links to one dentist section. Dentist sections are visually separated and mobile-first.
+English deployment: Extract the ZIP, upload the files and assets/ folder to the repository root, then enable GitHub Pages from main / root in Settings > Pages. No build step or server dependency.
